@@ -1,4 +1,4 @@
-package api;
+package api.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
@@ -21,3 +21,4 @@ public class FolderCreatedResponse {
     public String getHref() { return href; }
     public Boolean getTemplated() { return templated; }
 }
+

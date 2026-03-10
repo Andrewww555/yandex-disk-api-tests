@@ -1,4 +1,4 @@
-package api;
+package api.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
@@ -28,3 +28,4 @@ public class ResourceResponse {
     public String getCreated() { return created; }
     public String getModified() { return modified; }
 }
+
